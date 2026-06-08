@@ -23,6 +23,7 @@ calcular: Resolve a expressão do visor usando a função eval(), exibindo a men
 # Testando as Operações
 
 # Soma
+
 ![Soma](soma.png)
 
 # Subtração
@@ -35,3 +36,4 @@ calcular: Resolve a expressão do visor usando a função eval(), exibindo a men
 ![Divisão](divisao.png)
 
 (Melhor detalhamento feito em comentario na linha do codigo Javascript)
+
