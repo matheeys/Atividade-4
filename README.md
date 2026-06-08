@@ -23,13 +23,17 @@ calcular: Resolve a expressão do visor usando a função eval(), exibindo a men
 # Testando as Operações
 
 # Soma
-(soma.png)
+
+![Soma](soma.png)
 
 # Subtração
-(subtracao.png)
+![Subtração](subtracao.png)
 
 # Multiplicação
-(multiplicacao.png)
+![Multiplicação](multiplicacao.png)
 
 # Divisão
-(divisao.png)
+![Divisão](divisao.png)
+
+(Melhor detalhamento feito em comentario na linha do codigo Javascript)
+
